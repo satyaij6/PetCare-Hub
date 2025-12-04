@@ -20,6 +20,11 @@ export default function BookingModal({
 }) {
   const [isOpen, setIsOpen] = useState(false);
   const [date, setDate] = useState<Date>();
+  const [petName, setPetName] = useState("");
+  const [petType, setPetType] = useState("dog");
+  const [service, setService] = useState(defaultService || "full-grooming");
+  const [ownerName, setOwnerName] = useState("");
+  const [phone, setPhone] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const { toast } = useToast();
@@ -27,16 +32,34 @@ export default function BookingModal({
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
-    // Simulate API call
+
+    // Build booking message
+    const msg = `New booking request:\nPet: ${petName}\nType: ${petType}\nService: ${service}\nDate: ${date ? format(date, "PPP") : "N/A"}\nOwner: ${ownerName}\nContact: ${phone}`;
+
+    // Prepare target WhatsApp number (from user request). If 10 digits, assume India and prefix 91.
+    let target = "8919543937";
+    let cleaned = target.replace(/\D/g, "");
+    if (cleaned.length === 10) cleaned = `91${cleaned}`;
+
+    const url = `https://wa.me/${cleaned}?text=${encodeURIComponent(msg)}`;
+
+    // Open WhatsApp in new tab so user can send/view the message
+    try {
+      window.open(url, "_blank");
+    } catch (err) {
+      // Fallback to navigating the current window
+      window.location.href = url;
+    }
+
+    // Simulate API call / show success state
     setTimeout(() => {
       setIsSubmitting(false);
       setIsSuccess(true);
       toast({
         title: "Appointment Requested!",
-        description: "We'll confirm your slot via WhatsApp shortly.",
+        description: "We have opened WhatsApp with your booking details.",
       });
-    }, 1500);
+    }, 800);
   };
 
   const resetForm = () => {
@@ -67,11 +90,11 @@ export default function BookingModal({
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
                   <Label htmlFor="petName">Pet's Name</Label>
-                  <Input id="petName" placeholder="e.g. Bruno" required className="bg-white border-stone-200 rounded-xl" />
+                  <Input id="petName" value={petName} onChange={(e) => setPetName(e.target.value)} placeholder="e.g. Bruno" required className="bg-white border-stone-200 rounded-xl" />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="petType">Pet Type</Label>
-                  <Select defaultValue="dog">
+                  <Select value={petType} onValueChange={(v) => setPetType(v)}>
                     <SelectTrigger className="bg-white border-stone-200 rounded-xl">
                       <SelectValue placeholder="Select type" />
                     </SelectTrigger>
@@ -86,7 +109,7 @@ export default function BookingModal({
 
               <div className="space-y-2">
                 <Label htmlFor="service">Service</Label>
-                <Select defaultValue={defaultService || "full-grooming"}>
+                <Select value={service} onValueChange={(v) => setService(v)}>
                   <SelectTrigger className="bg-white border-stone-200 rounded-xl">
                     <SelectValue placeholder="Select service" />
                   </SelectTrigger>
@@ -127,12 +150,12 @@ export default function BookingModal({
 
               <div className="space-y-2">
                 <Label htmlFor="ownerName">Owner Name</Label>
-                <Input id="ownerName" placeholder="Your Name" required className="bg-white border-stone-200 rounded-xl" />
+                <Input id="ownerName" value={ownerName} onChange={(e) => setOwnerName(e.target.value)} placeholder="Your Name" required className="bg-white border-stone-200 rounded-xl" />
               </div>
 
               <div className="space-y-2">
                 <Label htmlFor="phone">WhatsApp Number</Label>
-                <Input id="phone" type="tel" placeholder="+91 98765 43210" required className="bg-white border-stone-200 rounded-xl" />
+                <Input id="phone" type="tel" value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+91 98765 43210" required className="bg-white border-stone-200 rounded-xl" />
               </div>
 
               <Button type="submit" className="w-full rounded-xl py-6 text-lg font-bold shadow-lg shadow-primary/20 mt-4" disabled={isSubmitting}>

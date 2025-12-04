@@ -216,7 +216,7 @@ export default function PuppyMatchModal({ trigger }: { trigger?: React.ReactNode
     
     setTimeout(() => {
         // Redirect to WhatsApp
-        window.location.href = `https://wa.me/919876543210?text=Hi%20I%20want%20to%20know%20about%20${selectedBreed?.name}%20availability`;
+        window.location.href = `https://wa.me/919392719102?text=Hi%20I%20want%20to%20know%20about%20${selectedBreed?.name}%20availability`;
     }, 1500);
   };
 

@@ -1,8 +1,8 @@
 import { useState, useRef, useEffect } from "react";
 import { motion, useMotionValue, useTransform } from "framer-motion";
 import { Divide } from "lucide-react";
-import beforeImg from "@assets/stock_images/dirty_messy_dog_outd_71c3c504.jpg";
-import afterImg from "@assets/stock_images/clean_fluffy_groomed_82916657.jpg";
+import beforeImg from "@assets/stock_images/dirty_dusky.png";
+import afterImg from "@assets/stock_images/clean_dusky.png";
 
 export default function ComparisonSlider() {
   const [sliderPosition, setSliderPosition] = useState(50);

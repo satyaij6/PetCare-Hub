@@ -3,9 +3,12 @@ import Autoplay from "embla-carousel-autoplay";
 import useEmblaCarousel from "embla-carousel-react";
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle, Star } from "lucide-react";
-import hero1 from "@assets/stock_images/happy_dog_getting_gr_4ef8c24c.jpg";
+import hero1 from "@assets/stock_images/hair_cut.png";
 import hero2 from "@assets/stock_images/dog_owner_hugging_go_f20b7c18.jpg";
 import hero3 from "@assets/stock_images/clean_fluffy_groomed_82916657.jpg";
+import thumb1 from "@assets/stock_images/beagle_puppy_883d505c.jpg";
+import thumb2 from "@assets/stock_images/pug_puppy_7afc6788.jpg";
+import thumb3 from "@assets/stock_images/pomeranian_puppy_24fb45e9.jpg";
 import PuppyMatchModal from "@/components/home/PuppyMatchModal";
 import BookingModal from "@/components/home/BookingModal";
 
@@ -13,6 +16,7 @@ export default function Hero() {
   const [emblaRef] = useEmblaCarousel({ loop: true }, [Autoplay({ delay: 4000 })]);
 
   const slides = [hero1, hero2, hero3];
+  const thumbnails = [thumb1, thumb2, thumb3];
 
   return (
     <section id="hero" className="relative min-h-[90vh] flex items-center overflow-hidden bg-[#F9F5EF]">
@@ -30,8 +34,10 @@ export default function Hero() {
         >
           <div className="inline-flex items-center gap-2 bg-white py-2 px-4 rounded-full shadow-sm border border-stone-100">
             <div className="flex -space-x-2">
-              {[1, 2, 3].map((i) => (
-                <div key={i} className="w-6 h-6 rounded-full bg-stone-200 border-2 border-white" />
+              {thumbnails.map((src, idx) => (
+                <div key={idx} className="w-6 h-6 rounded-full overflow-hidden border-2 border-white">
+                  <img src={src as unknown as string} alt={`thumb-${idx}`} className="w-full h-full object-cover block" />
+                </div>
               ))}
             </div>
             <div className="flex items-center gap-1 text-sm font-medium text-stone-600">

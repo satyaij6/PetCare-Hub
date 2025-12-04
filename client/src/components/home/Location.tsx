@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { MapPin, Phone, Clock, Mail } from "lucide-react";
 
-export default function Location() {
+export default function Location({ selectedBreed }: { selectedBreed?: { name?: string } }) {
   return (
     <section id="contact" className="py-24 bg-white">
       <div className="container mx-auto px-4 md:px-6">
@@ -55,14 +55,21 @@ export default function Location() {
                 </div>
                 <div>
                   <h4 className="font-bold text-primary">Contact</h4>
-                  <p className="text-stone-600 text-sm">+91 98765 43210</p>
+                  <p className="text-stone-600 text-sm">+91 9392719102</p>
                   <p className="text-stone-600 text-sm">hello@petcarehub.com</p>
                 </div>
               </div>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <Button size="lg" className="rounded-full bg-[#25D366] hover:bg-[#20b858] text-white border-none shadow-lg shadow-green-200">
+              <Button
+                size="lg"
+                className="rounded-full bg-[#25D366] hover:bg-[#20b858] text-white border-none shadow-lg shadow-green-200"
+                onClick={() => {
+                  const text = `Hi I want to know the more services being offered at Pet Care Hub.`;
+                  window.location.href = `https://wa.me/919392719102?text=${encodeURIComponent(text)}`;
+                }}
+              >
                 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA" className="w-5 h-5 mr-2 brightness-0 invert" />
                 WhatsApp Us
               </Button>

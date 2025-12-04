@@ -1,9 +1,9 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Scissors, Bath, Footprints, Ear, ShoppingBag, HeartHandshake } from "lucide-react";
 import { motion } from "framer-motion";
-import service1 from "@assets/stock_images/happy_dog_getting_gr_4ef8c24c.jpg";
+import service1 from "@assets/stock_images/hair_cut.png";
 import service2 from "@assets/stock_images/dog_bath_shampoo_bub_bc58f798.jpg";
-import service3 from "@assets/stock_images/dog_nail_trimming_89118240.jpg";
+import service3 from "@assets/stock_images/dog_nails.png";
 import service4 from "@assets/stock_images/dog_ear_cleaning_982cc743.jpg";
 import service5 from "@assets/stock_images/dog_eating_healthy_f_16da2e26.jpg";
 import service6 from "@assets/stock_images/veterinarian_consult_36c46845.jpg";
