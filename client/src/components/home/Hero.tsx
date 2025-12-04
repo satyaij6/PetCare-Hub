@@ -7,6 +7,7 @@ import hero1 from "@assets/stock_images/happy_dog_getting_gr_4ef8c24c.jpg";
 import hero2 from "@assets/stock_images/dog_owner_hugging_go_f20b7c18.jpg";
 import hero3 from "@assets/stock_images/clean_fluffy_groomed_82916657.jpg";
 import PuppyMatchModal from "@/components/home/PuppyMatchModal";
+import BookingModal from "@/components/home/BookingModal";
 
 export default function Hero() {
   const [emblaRef] = useEmblaCarousel({ loop: true }, [Autoplay({ delay: 4000 })]);
@@ -48,10 +49,14 @@ export default function Hero() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="rounded-full text-lg px-8 py-6 shadow-xl shadow-primary/20 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-1 transition-all duration-300">
-              Book Grooming
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
+            <BookingModal 
+              trigger={
+                <Button size="lg" className="rounded-full text-lg px-8 py-6 shadow-xl shadow-primary/20 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-1 transition-all duration-300">
+                  Book Grooming
+                  <ArrowRight className="ml-2 w-5 h-5" />
+                </Button>
+              }
+            />
             <PuppyMatchModal 
               trigger={
                 <Button variant="outline" size="lg" className="rounded-full text-lg px-8 py-6 border-2 hover:bg-stone-50 bg-white/50 backdrop-blur-sm">

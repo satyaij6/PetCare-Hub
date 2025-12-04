@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Facebook, Instagram, Twitter } from "lucide-react";
+import BookingModal from "@/components/home/BookingModal";
 
 export default function Footer() {
   return (
@@ -9,9 +10,13 @@ export default function Footer() {
         <div className="text-center mb-20 max-w-2xl mx-auto space-y-6">
           <h2 className="text-4xl md:text-5xl font-heading font-bold">Ready to Treat Your Pet?</h2>
           <p className="text-white/60 text-lg">Give your furry friend the premium care they deserve. Slots fill up fast!</p>
-          <Button size="lg" className="rounded-full bg-white text-[#2F2F2F] hover:bg-stone-100 px-10 py-6 text-lg font-bold shadow-xl shadow-white/10 hover:scale-105 transition-all duration-300">
-            Book Appointment Now
-          </Button>
+          <BookingModal 
+            trigger={
+              <Button size="lg" className="rounded-full bg-white text-[#2F2F2F] hover:bg-stone-100 px-10 py-6 text-lg font-bold shadow-xl shadow-white/10 hover:scale-105 transition-all duration-300">
+                Book Appointment Now
+              </Button>
+            }
+          />
         </div>
 
         <div className="border-t border-white/10 pt-12 grid md:grid-cols-4 gap-8">

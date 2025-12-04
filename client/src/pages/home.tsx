@@ -9,6 +9,7 @@ import Location from "@/components/home/Location";
 import Footer from "@/components/home/Footer";
 import { motion, useScroll, useSpring } from "framer-motion";
 import { Button } from "@/components/ui/button";
+import BookingModal from "@/components/home/BookingModal";
 
 export default function Home() {
   const { scrollYProgress } = useScroll();
@@ -42,9 +43,13 @@ export default function Home() {
 
       {/* Sticky Mobile CTA */}
       <div className="fixed bottom-0 left-0 right-0 p-4 bg-white/80 backdrop-blur-md border-t border-stone-100 md:hidden z-50">
-        <Button className="w-full rounded-full shadow-lg py-6 text-lg">
-          Book Grooming Now
-        </Button>
+        <BookingModal 
+          trigger={
+            <Button className="w-full rounded-full shadow-lg py-6 text-lg">
+              Book Grooming Now
+            </Button>
+          }
+        />
       </div>
     </div>
   );

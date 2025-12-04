@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Menu, X, Phone } from "lucide-react";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import BookingModal from "@/components/home/BookingModal";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -40,9 +41,13 @@ export default function Navbar() {
               {link.name}
             </a>
           ))}
-          <Button className="rounded-full bg-primary hover:bg-primary/90 text-white px-6 shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300">
-            Book Now
-          </Button>
+          <BookingModal 
+            trigger={
+              <Button className="rounded-full bg-primary hover:bg-primary/90 text-white px-6 shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300">
+                Book Now
+              </Button>
+            }
+          />
         </div>
 
         {/* Mobile Toggle */}
@@ -74,9 +79,13 @@ export default function Navbar() {
                   {link.name}
                 </a>
               ))}
-              <Button className="w-full rounded-full mt-4 py-6 text-lg">
-                Book Appointment
-              </Button>
+              <BookingModal 
+                trigger={
+                  <Button className="w-full rounded-full mt-4 py-6 text-lg">
+                    Book Appointment
+                  </Button>
+                }
+              />
             </div>
           </motion.div>
         )}

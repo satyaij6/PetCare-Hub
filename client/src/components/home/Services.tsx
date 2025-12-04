@@ -7,6 +7,7 @@ import service3 from "@assets/stock_images/dog_nail_trimming_89118240.jpg";
 import service4 from "@assets/stock_images/dog_ear_cleaning_982cc743.jpg";
 import service5 from "@assets/stock_images/dog_eating_healthy_f_16da2e26.jpg";
 import service6 from "@assets/stock_images/veterinarian_consult_36c46845.jpg";
+import BookingModal from "@/components/home/BookingModal";
 
 const services = [
   {
@@ -14,42 +15,48 @@ const services = [
     price: "₹1499",
     icon: Scissors,
     image: service1,
-    desc: "Complete styling, bath, and hygiene check."
+    desc: "Complete styling, bath, and hygiene check.",
+    slug: "full-grooming"
   },
   {
     title: "Bath & Shampoo",
     price: "₹899",
     icon: Bath,
     image: service2,
-    desc: "Deep clean with hypoallergenic shampoos."
+    desc: "Deep clean with hypoallergenic shampoos.",
+    slug: "bath"
   },
   {
     title: "Nail Trimming",
     price: "₹299",
     icon: Footprints,
     image: service3,
-    desc: "Gentle filing and clipping for paw health."
+    desc: "Gentle filing and clipping for paw health.",
+    slug: "nail"
   },
   {
     title: "Ear Cleaning",
     price: "₹199",
     icon: Ear,
     image: service4,
-    desc: "Infection prevention and gentle cleaning."
+    desc: "Infection prevention and gentle cleaning.",
+    slug: "ear"
   },
   {
     title: "Pet Food Delivery",
     price: "From ₹499",
     icon: ShoppingBag,
     image: service5,
-    desc: "Premium brands delivered to your door."
+    desc: "Premium brands delivered to your door.",
+    slug: "food"
   },
   {
     title: "Puppy Consultation",
     price: "Free",
     icon: HeartHandshake,
     image: service6,
-    desc: "Expert advice for new pet parents."
+    desc: "Expert advice for new pet parents.",
+    slug: "consultation"
   }
 ];
 
@@ -93,10 +100,15 @@ export default function Services() {
                   <p className="text-stone-500 text-sm">{service.desc}</p>
                 </div>
 
-                <Button className="w-full rounded-xl bg-stone-100 text-stone-900 hover:bg-primary hover:text-white transition-all duration-300 group/btn">
-                  Book Now
-                  <ArrowRight className="ml-2 w-4 h-4 opacity-0 -translate-x-2 group-hover/btn:opacity-100 group-hover/btn:translate-x-0 transition-all" />
-                </Button>
+                <BookingModal 
+                  defaultService={service.slug}
+                  trigger={
+                    <Button className="w-full rounded-xl bg-stone-100 text-stone-900 hover:bg-primary hover:text-white transition-all duration-300 group/btn">
+                      Book Now
+                      <ArrowRight className="ml-2 w-4 h-4 opacity-0 -translate-x-2 group-hover/btn:opacity-100 group-hover/btn:translate-x-0 transition-all" />
+                    </Button>
+                  }
+                />
               </div>
             </motion.div>
           ))}
