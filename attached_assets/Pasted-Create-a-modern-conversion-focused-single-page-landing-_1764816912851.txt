@@ -1,0 +1,149 @@
+Create a modern, conversion-focused single-page landing website for a pet shop business located in Hyderabad, India. The placeholder brand name is “PetCare Hub Hyderabad.”
+
+The website must look premium, emotionally appealing, trustworthy, and professionally branded — not cheap or template-looking.
+
+Styling Guidelines:
+
+Modern premium layout with clean spacing and soft edges
+
+Color palette: white (#FFFFFF), warm beige (#F9F5EF), soft pastel blue (#CDE7F0), charcoal accent (#2F2F2F)
+
+Rounded UI elements (buttons, cards, containers)
+
+Use soft shadows and subtle gradients
+
+Font pairing:
+
+Headings: Poppins Bold
+
+Body: Inter Regular
+
+Use high-quality dog/pet-themed stock images throughout
+
+Page Structure:
+1️⃣ Hero Section
+
+Headline: “Premium Grooming & Pet Care — Made Easy for Pet Parents in Hyderabad.”
+
+Subheadline: “Join 1000+ happy pets. Fast booking, trusted grooming, healthy products.”
+
+Two buttons:
+
+Primary: Book Grooming Appointment
+
+Secondary: Find the Right Puppy (AI Match)
+
+Trust badges:
+
+“Certified Groomers”
+
+“Verified Products”
+
+“1500+ Happy Clients”
+
+Include a large autoplay hero slider with:
+
+Grooming results (before/after)
+
+Happy pets at the store
+
+Owner interacting with pets
+
+Store photo
+
+The slider must have smooth transitions and dot navigation.
+
+2️⃣ About Section
+
+Short paragraph describing the values, experience, and care standards.
+Bullet highlights:
+
+✔ Safe & gentle grooming products
+
+✔ Trained groomers
+
+✔ Friendly experience for anxious pets
+
+3️⃣ Services Grid
+
+Section title: “Services We Offer”
+Create service cards with icons, images, and pricing placeholders:
+
+Full Grooming
+
+Bath & Shampoo
+
+Nail Trimming
+
+Ear Cleaning
+
+Pet Food Delivery
+
+Puppy Consultation
+Each card should include a mini “Book Now” button.
+
+4️⃣ Before & After Slider
+
+Add an interactive comparison slider showing grooming transformation.
+
+Caption:
+“See the Difference Professional Grooming Makes”
+
+5️⃣ AI Puppy Match Section
+
+Title: “Find the Perfect Puppy for Your Lifestyle”
+Subtext: brief explanation of how the AI tool matches dog breeds based on lifestyle, family type, space, grooming comfort, and energy levels.
+CTA Button:
+Start Puppy Match →
+
+6️⃣ Testimonial Slider
+
+Add a carousel slider with customer images, star ratings, and short text.
+
+Examples:
+
+⭐⭐⭐⭐⭐ “My dog loves coming here!” — Megha S.
+
+⭐⭐⭐⭐⭐ “Booking is easy & team is professional.” — Arjun R.
+
+Background: soft pastel color with rounded container.
+
+7️⃣ Location & Map
+
+Embedded Google Map placeholder
+
+Business hours table
+
+WhatsApp & call buttons
+
+8️⃣ Final CTA Section
+
+Centered text:
+“Ready to Treat Your Pet?”
+Button: “Book Appointment Now”
+
+Technical Requirements:
+
+Fully responsive mobile-first layout
+
+High-quality slider with smooth transitions (no cheap effects)
+
+Sticky bottom CTA on mobile: “Book Grooming Now”
+
+Clean spacing, strong button hierarchy
+
+Include animations: fade-ins and soft hover effects (not too flashy)
+
+Output Requirements:
+
+Provide:
+
+Full clean code
+
+A preview link
+
+A separate text file with all copy/content editable
+
+Export images as placeholder URLs
+
+Tone: Premium, warm, friendly, and professional.

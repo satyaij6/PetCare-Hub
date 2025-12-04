@@ -1,0 +1,107 @@
+UI & Branding Style:
+
+Minimal, luxury-inspired layout
+
+Rounded corners and soft shadows for depth
+
+Use glassmorphism elements sparingly (hero buttons or cards)
+
+Color palette: soft beige (#F8F5EE), pastel blue (#CFE9F3), white (#FFFFFF), charcoal (#2D2D2D)
+
+Use friendly pet illustrations as accents (not cheesy)
+
+Typography:
+
+Headings: Poppins Semi-Bold
+
+Body: Inter Regular
+
+Use large heading sizes with breathing space
+
+Animation & Interaction Rules:
+
+Include smooth scroll and parallax image effects
+
+Add subtle micro-interactions on hover (scale 1.03 max)
+
+Fade-in elements with timing (200–500ms stagger)
+
+Use spring animations for button hover
+
+Add Lottie animation placeholders for:
+
+Paw print loader
+
+Puppy wagging tail
+
+Grooming icon
+
+Use GSAP or Framer Motion-style transitions (if supported)
+
+No harsh or cheap animations — keep elegant and soft
+
+Sections Structure (with motion cues):
+
+1️⃣ Hero Section
+
+Large fullscreen hero with floating parallax pet image and soft gradient overlay
+
+Text animates in with fade-up + delay
+
+Buttons have liquid motion ripple effect
+
+Add autoplay carousel with smooth crossfade transitions
+
+CTA buttons:
+
+Primary: Book Grooming Appointment
+
+Secondary: Find My Puppy Match (AI)
+
+2️⃣ About Section
+
+Animated paw trail timeline on scroll
+
+Soft slide-in text from alternating sides
+
+3️⃣ Services Section
+
+Use card hover effects: slight lift + shadow + icon animation
+
+Optional: service icons animate stroke-drawing on first view
+
+4️⃣ Before/After Grooming Slider
+
+Smooth draggable slider with parallax movement
+
+Strong motion feedback when dragging
+
+5️⃣ AI Puppy Match Section
+
+Lottie puppy thinking animation
+
+Button pulses slowly (breathing animation)
+
+6️⃣ Testimonials Slider
+
+Carousel auto-scroll with soft easing
+
+Star ratings animate with reveal timing
+
+7️⃣ Location + Embedded Map
+
+Hide map until scrolled into view → fade + scale in
+
+8️⃣ Final CTA
+
+Bold typography, subtle glowing button, soft paw particle effect background
+
+Performance & Quality Control:
+
+Must remain fast and mobile-optimized
+
+Lazy-load images and animations
+
+All button tap targets mobile-friendly
+
+Smooth 60fps animations (no heavy lag)
