@@ -6,6 +6,7 @@ import { ArrowRight, CheckCircle, Star } from "lucide-react";
 import hero1 from "@assets/stock_images/happy_dog_getting_gr_4ef8c24c.jpg";
 import hero2 from "@assets/stock_images/dog_owner_hugging_go_f20b7c18.jpg";
 import hero3 from "@assets/stock_images/clean_fluffy_groomed_82916657.jpg";
+import PuppyMatchModal from "@/components/home/PuppyMatchModal";
 
 export default function Hero() {
   const [emblaRef] = useEmblaCarousel({ loop: true }, [Autoplay({ delay: 4000 })]);
@@ -51,9 +52,13 @@ export default function Hero() {
               Book Grooming
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
-            <Button variant="outline" size="lg" className="rounded-full text-lg px-8 py-6 border-2 hover:bg-stone-50 bg-white/50 backdrop-blur-sm">
-              Find Right Puppy
-            </Button>
+            <PuppyMatchModal 
+              trigger={
+                <Button variant="outline" size="lg" className="rounded-full text-lg px-8 py-6 border-2 hover:bg-stone-50 bg-white/50 backdrop-blur-sm">
+                  Find Right Puppy
+                </Button>
+              }
+            />
           </div>
 
           <div className="flex flex-wrap gap-4 pt-4">

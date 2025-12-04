@@ -1,0 +1,99 @@
+Add a fully working AI Puppy Match feature triggered when the user clicks the “Find My Puppy Match (AI)” button.
+
+The feature must open as a beautiful modal or popup, not redirect to another page.
+
+UX Requirements:
+
+Modal appears with a soft fade-in and scale animation.
+
+Background behind modal becomes blurred (glassmorphism effect).
+
+Include a friendly animated dog icon or Lottie animation at the top.
+
+Show a visible step counter: Step 1 of 6.
+
+Use big buttons (not dropdowns) for faster input.
+
+Show progress bar increasing after each step.
+
+Questions Logic (Sequential):
+
+Ask the following questions one-by-one:
+
+Q1: What type of home do you live in?
+Options: Apartment, House With Small Yard, House With Large Yard
+
+Q2: How active is your lifestyle?
+Options: High Activity, Moderate Activity, Low Activity
+
+Q3: Who will the puppy live with?
+Options: Kids, Adults Only, Seniors, Family Mix
+
+Q4: How much grooming are you comfortable with?
+Options: Low Maintenance, Medium Maintenance, High Grooming is Fine
+
+Q5: Preferred size?
+Options: Small, Medium, Large, No Preference
+
+Q6: Monthly budget for food and care?
+Options: Under ₹2,500, ₹2,500–₹5,000, Over ₹5,000
+
+Breeds Logic Engine:
+
+Based on user inputs, match 1–3 suitable breeds using rule-based logic.
+Examples:
+
+Apartment + low grooming + family + low budget → Pug
+
+Active lifestyle + house + medium grooming → Beagle
+
+Kids + apartment + friendly temperament → Shih Tzu / French Bulldog
+
+If multiple breeds match, show the top 3 ranked by compatibility.
+
+Output Screen:
+
+Show results in a card format with:
+
+Breed name
+
+Short description (temperament, energy level, grooming needs)
+
+1–2 stock images or placeholder image slots
+
+Compatibility score (0–100%)
+
+Add a CTA section:
+
+Primary CTA button:
+Check Availability
+
+Secondary CTA button:
+Talk to an Expert
+
+Lead Capture (Required):
+
+Before showing availability or connecting to WhatsApp, show a form:
+
+“Enter your name & WhatsApp number to continue.”
+
+Fields:
+
+Full Name
+
+WhatsApp Number
+
+Submit button:
+Show My Puppy Availability
+
+After submission → send leads to a placeholder database, Google Sheet, or simulated console output.
+
+Final Behavior:
+
+After submission, redirect the user to either:
+
+WhatsApp chat link placeholder: https://wa.me/<number>?text=Hi%20I%20want%20to%20know%20about%20puppy%20availability
+
+Or show: “A team member will contact you soon.”
+
+The modal should close smoothly with a fade-out animation.

@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { motion } from "framer-motion";
 import puppyImg from "@assets/stock_images/cute_puppy_looking_a_4185131d.jpg";
+import PuppyMatchModal from "@/components/home/PuppyMatchModal";
 
 export default function PuppyMatch() {
   return (
@@ -45,11 +46,15 @@ export default function PuppyMatch() {
             <p className="text-xl text-white/70 leading-relaxed">
               Not sure which breed is right for you? Our AI tool analyzes your living space, activity level, and family type to suggest your perfect furry companion.
             </p>
-
-            <Button className="rounded-full bg-[#CDE7F0] text-[#2F2F2F] hover:bg-white px-8 py-6 text-lg font-bold shadow-lg shadow-blue-900/20 transition-all duration-300 hover:scale-105">
-              Start Puppy Match
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
+            
+            <PuppyMatchModal 
+              trigger={
+                <Button className="rounded-full bg-[#CDE7F0] text-[#2F2F2F] hover:bg-white px-8 py-6 text-lg font-bold shadow-lg shadow-blue-900/20 transition-all duration-300 hover:scale-105">
+                  Start Puppy Match
+                  <ArrowRight className="ml-2 w-5 h-5" />
+                </Button>
+              }
+            />
           </div>
         </div>
       </div>
